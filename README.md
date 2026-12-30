@@ -67,7 +67,7 @@ Pengujian dilakukan melalui beberapa tahapan:
 | No. | Nama | NIM |
 |---|---|---|
 | 1 | Muh. Irwansyah | 241011074 |
-| 2 | [Nama Anggota Kedua] | [NIM] |
+| 2 | Fadilah Chairunnisa | 241011091 |
 
 ## Cara Menjalankan
 
