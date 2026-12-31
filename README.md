@@ -68,6 +68,7 @@ Pengujian dilakukan melalui beberapa tahapan:
 |---|---|---|
 | 1 | Muh. Irwansyah | 241011074 |
 | 2 | Fadilah Chairunnisa | 241011091 |
+| 3 | Syakila Zhalzhabila | 241011100 |
 
 ## Cara Menjalankan
 
